@@ -1,1 +1,1 @@
-Welcome to the SocrateBot wiki!
+Just messing around with the Wiki feature, hope I'll have time to right Socrate's one soon enough !
